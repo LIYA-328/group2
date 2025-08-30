@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>星途智伴组官方网站</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <svg class="logo-svg" viewBox="0 0 100 100">
+                    <defs>
+                        <linearGradient id="starGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#4A90E2;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#2E5BBA;stop-opacity:1" />
+                        </linearGradient>
+                        <filter id="glow">
+                            <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+                            <feMerge> 
+                                <feMergeNode in="coloredBlur"/>
+                                <feMergeNode in="SourceGraphic"/> 
+                            </feMerge>
+                        </filter>
+                    </defs>
+                    <circle cx="50" cy="50" r="45" fill="#1a1a2e" stroke="#16213e" stroke-width="2"/>
+                    <circle cx="50" cy="50" r="35" fill="none" stroke="#4A90E2" stroke-width="1" opacity="0.3"/>
+                    <polygon points="50,15 58,35 80,35 63,50 70,70 50,58 30,70 37,50 20,35 42,35" 
+                             fill="url(#starGradient)" filter="url(#glow)"/>
+                    <circle cx="25" cy="25" r="3" fill="#4A90E2" opacity="0.8"/>
+                    <circle cx="75" cy="25" r="3" fill="#4A90E2" opacity="0.8"/>
+                    <circle cx="25" cy="75" r="3" fill="#4A90E2" opacity="0.8"/>
+                    <circle cx="75" cy="75" r="3" fill="#4A90E2" opacity="0.8"/>
+                </svg>
+                <span class="nav-title">星途智伴组</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">首页</a></li>
+                <li><a href="#members" class="nav-link">团队成员</a></li>
+                <li><a href="#vision" class="nav-link">团队愿景</a></li>
+                <li><a href="#rules" class="nav-link">管理规则</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 主页海报区域 -->
+    <section id="home" class="hero-section">
+        <div class="hero-background">
+            <div class="stars"></div>
+            <div class="hero-content">
+                <div class="hero-logo">
+                    <svg class="main-logo" viewBox="0 0 200 200">
+                        <defs>
+                            <linearGradient id="mainStarGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#4A90E2;stop-opacity:1" />
+                                <stop offset="50%" style="stop-color:#5BA3F5;stop-opacity:1" />
+                                <stop offset="100%" style="stop-color:#2E5BBA;stop-opacity:1" />
+                            </linearGradient>
+                            <filter id="mainGlow">
+                                <feGaussianBlur stdDeviation="4" result="coloredBlur"/>
+                                <feMerge> 
+                                    <feMergeNode in="coloredBlur"/>
+                                    <feMergeNode in="SourceGraphic"/> 
+                                </feMerge>
+                            </filter>
+                            <radialGradient id="bgGradient" cx="50%" cy="50%" r="50%">
+                                <stop offset="0%" style="stop-color:#1a1a2e;stop-opacity:1" />
+                                <stop offset="100%" style="stop-color:#16213e;stop-opacity:1" />
+                            </radialGradient>
+                        </defs>
+                        <circle cx="100" cy="100" r="90" fill="url(#bgGradient)" stroke="#4A90E2" stroke-width="3" opacity="0.8"/>
+                        <circle cx="100" cy="100" r="70" fill="none" stroke="#4A90E2" stroke-width="2" opacity="0.4"/>
+                        <circle cx="100" cy="100" r="50" fill="none" stroke="#4A90E2" stroke-width="1" opacity="0.2"/>
+                        <polygon points="100,30 116,70 160,70 126,100 140,140 100,116 60,140 74,100 40,70 84,70" 
+                                 fill="url(#mainStarGradient)" filter="url(#mainGlow)" stroke="#ffffff" stroke-width="1" opacity="0.9"/>
+                        <circle cx="50" cy="50" r="4" fill="#4A90E2" opacity="0.9">
+                            <animate attributeName="opacity" values="0.3;1;0.3" dur="2s" repeatCount="indefinite"/>
+                        </circle>
+                        <circle cx="150" cy="50" r="4" fill="#4A90E2" opacity="0.9">
+                            <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/>
+                        </circle>
+                        <circle cx="50" cy="150" r="4" fill="#4A90E2" opacity="0.9">
+                            <animate attributeName="opacity" values="0.3;1;0.3" dur="2.5s" repeatCount="indefinite"/>
+                        </circle>
+                        <circle cx="150" cy="150" r="4" fill="#4A90E2" opacity="0.9">
+                            <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/>
+                        </circle>
+                    </svg>
+                </div>
+                <h1 class="hero-title">星途智伴组</h1>
+                <p class="hero-subtitle">星途共武，智伴同行——智能体为赛，创新不止步</p>
+                <div class="hero-buttons">
+                    <button class="btn-primary">了解更多</button>
+                    <button class="btn-secondary">联系我们</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 滚动播放容器 -->
+    <div class="scroll-container">
+        <!-- 团队成员介绍 -->
+        <section id="members" class="section members-section">
+            <div class="container">
+                <h2 class="section-title">团队成员</h2>
+                <div class="members-grid">
+                    <div class="member-card leader">
+                        <div class="member-avatar">
+                            <div class="avatar-placeholder">唐</div>
+                        </div>
+                        <h3 class="member-name">唐应卓</h3>
+                        <p class="member-role">组长</p>
+                        <div class="member-description">
+                            <p>负责团队整体规划和项目管理</p>
+                        </div>
+                    </div>
+                    
+                    <div class="member-card">
+                        <div class="member-avatar">
+                            <div class="avatar-placeholder">杨</div>
+                        </div>
+                        <h3 class="member-name">杨盛宇</h3>
+                        <p class="member-role">技术支持</p>
+                        <div class="member-description">
+                            <p>负责技术架构设计和开发支持</p>
+                        </div>
+                    </div>
+                    
+                    <div class="member-card">
+                        <div class="member-avatar">
+                            <div class="avatar-placeholder">李</div>
+                        </div>
+                        <h3 class="member-name">李春晓</h3>
+                        <p class="member-role">组员</p>
+                        <div class="member-description">
+                            <p>参与项目开发和团队协作</p>
+                        </div>
+                    </div>
+                    
+                    <div class="member-card">
+                        <div class="member-avatar">
+                            <div class="avatar-placeholder">张</div>
+                        </div>
+                        <h3 class="member-name">张淳然</h3>
+                        <p class="member-role">组员</p>
+                        <div class="member-description">
+                            <p>参与项目开发和团队协作</p>
+                        </div>
+                    </div>
+                    
+                    <div class="member-card">
+                        <div class="member-avatar">
+                            <div class="avatar-placeholder">郑</div>
+                        </div>
+                        <h3 class="member-name">郑梦瑶</h3>
+                        <p class="member-role">组员</p>
+                        <div class="member-description">
+                            <p>参与项目开发和团队协作</p>
+                        </div>
+                    </div>
+                    
+                    <div class="member-card">
+                        <div class="member-avatar">
+                            <div class="avatar-placeholder">李</div>
+                        </div>
+                        <h3 class="member-name">李昕彤</h3>
+                        <p class="member-role">组员</p>
+                        <div class="member-description">
+                            <p>参与项目开发和团队协作</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 团队愿景 -->
+        <section id="vision" class="section vision-section">
+            <div class="container">
+                <h2 class="section-title">团队愿景</h2>
+                <div class="vision-content">
+                    <div class="vision-text">
+                        <p class="vision-quote">
+                            我们相信，每一个伟大的旅程（途）都始于一个微小的火花，并由志同道合的伙伴（伴）共同完成。在浩瀚的知识与数据宇宙中，我们每个人都是一颗独特的星星（星），拥有独特的智慧和光芒。
+                        </p>
+                        <p class="vision-description">
+                            智途星伴组的使命，就是将这些分散的星光汇聚成一条清晰的智慧之路（智），照亮前行的方向，为彼此和我们的目标用户提供智能而温暖的陪伴。
+                        </p>
+                    </div>
+                    <div class="vision-graphic">
+                        <div class="stars-animation">
+                            <div class="star"></div>
+                            <div class="star"></div>
+                            <div class="star"></div>
+                            <div class="star"></div>
+                            <div class="star"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 内部管理规则 -->
+        <section id="rules" class="section rules-section">
+            <div class="container">
+                <h2 class="section-title">内部管理规则</h2>
+                <div class="rules-grid">
+                    <div class="rule-card">
+                        <div class="rule-number">01</div>
+                        <h3 class="rule-title">分工协作规则</h3>
+                        <p class="rule-content">
+                            明确组长统筹协调，技术支持专注智能体技术架构，其余成员依据长与创意、执行等工作，定期检查工，确保成员全面成长。
+                        </p>
+                    </div>
+                    
+                    <div class="rule-card">
+                        <div class="rule-number">02</div>
+                        <h3 class="rule-title">沟通交流规则</h3>
+                        <p class="rule-content">
+                            每日设10分钟简短晨会同步进度，每周固定1次小组深度研讨，成员遇问题随时在群内相关人员沟通，保证信息及时传递。
+                        </p>
+                    </div>
+                    
+                    <div class="rule-card">
+                        <div class="rule-number">03</div>
+                        <h3 class="rule-title">任务推进规则</h3>
+                        <p class="rule-content">
+                            组长分配智能体项目任务，设定清晰deadlines，成员自主规划任务节奏，关键节点（如智能体功能迭代、测试）提前2天汇报进展。
+                        </p>
+                    </div>
+                    
+                    <div class="rule-card">
+                        <div class="rule-number">04</div>
+                        <h3 class="rule-title">资源使用规则</h3>
+                        <p class="rule-content">
+                            共享AI工具账号、资料文档等资源，使用后及时归还，标注更新，技术支持定期维护、维护资源库，保障资源可用。
+                        </p>
+                    </div>
+                    
+                    <div class="rule-card">
+                        <div class="rule-number">05</div>
+                        <h3 class="rule-title">创新激励规则</h3>
+                        <p class="rule-content">
+                            鼓励成员提出智能体创新想法，各个小组讨论可行的，给予"创新之星"称号，在成果展示中突出贡献，激发创新热情。
+                        </p>
+                    </div>
+                    
+                    <div class="rule-card">
+                        <div class="rule-number">06</div>
+                        <h3 class="rule-title">冲突解决规则</h3>
+                        <p class="rule-content">
+                            组内遇分歧，先由当事人商讨解决，再提交讨论，聚焦智能体项目目标找共识，若难统一，以组长决策结合技术支持专业建议为准。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <svg class="footer-logo-svg" viewBox="0 0 50 50">
+                        <defs>
+                            <linearGradient id="footerGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#4A90E2;stop-opacity:0.8" />
+                                <stop offset="100%" style="stop-color:#2E5BBA;stop-opacity:0.8" />
+                            </linearGradient>
+                        </defs>
+                        <circle cx="25" cy="25" r="22" fill="#1a1a2e" stroke="#4A90E2" stroke-width="1" opacity="0.6"/>
+                        <polygon points="25,8 30,18 42,18 33,25 36,35 25,30 14,35 17,25 8,18 20,18" 
+                                 fill="url(#footerGradient)"/>
+                    </svg>
+                    <span>星途智伴组</span>
+                </div>
+                <p class="footer-text">星途共武，智伴同行——智能体为赛，创新不止步</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
